@@ -1,0 +1,73 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Hero from '../components/Hero.astro';
+
+const title = "Contact & Horaires";
+const description = "Retrouvez Café Artisan au cœur de Paris. Horaires, adresse, contact et plan d\'accès pour déguster nos cafés bio artisanaux. 42 rue de Rivoli, 75001 Paris.";
+const keywords = ["caf\u00e9 artisanal Paris", "caf\u00e9 bio Paris", "horaires caf\u00e9", "contact caf\u00e9", "rue de Rivoli", "caf\u00e9 Ch\u00e2telet", "caf\u00e9 parisien", "sp\u00e9cialit\u00e9s bio"];
+---
+
+<BaseLayout {title} {description} {keywords}>
+  <Hero
+    title="Retrouvez-nous au cœur de Paris"
+    subtitle="Venez découvrir l\'authenticité de nos cafés bio artisanaux dans notre espace chaleureux, où chaque tasse raconte une histoire de passion et de savoir-faire."
+  />
+
+  <!-- Content sections -->
+  <div class="content-wrapper">
+    <section class="content-section">
+      <h2>Nos Horaires d&#39;Ouverture</h2>
+      <p>Notre café artisanal vous accueille dans une atmosphère conviviale tout au long de la semaine. Du lundi au vendredi de 7h00 à 19h00, nous vous proposons vos cafés bio favoris pour bien commencer la journée ou faire une pause bienfaisante. Les week-ends, de 8h00 à 20h00, profitez de nos spécialités dans un cadre détendu, parfait pour savourer nos créations artisanales en famille ou entre amis.</p>
+    </section>
+
+    <section class="content-section">
+      <h2>Notre Adresse &amp; Plan d&#39;Accès</h2>
+      <p>Café Artisan vous attend au 42 rue de Rivoli, 75001 Paris, en plein cœur du quartier historique. Facilement accessible en métro (stations Châtelet-Les Halles, Louvre-Rivoli), notre café bio se trouve à quelques pas des principaux monuments parisiens. Que vous soyez en visite touristique ou habitant du quartier, notre emplacement privilégié fait de nous le point de rendez-vous idéal pour déguster un authentique café artisanal parisien.</p>
+    </section>
+
+    <section class="content-section">
+      <h2>Nous Contacter</h2>
+      <p>Pour toute question, réservation ou information sur nos cafés bio, notre équipe passionnée reste à votre écoute. Appelez-nous au 01 42 33 44 55 ou écrivez-nous à contact@cafe-artisan.fr. Vous pouvez également nous suivre sur nos réseaux sociaux pour découvrir nos nouveautés et l&#39;actualité de notre café artisanal. Nous répondons généralement sous 24h à toutes vos demandes.</p>
+    </section>
+
+    <section class="content-section">
+      <h2>Accessibilité &amp; Services</h2>
+      <p>Notre café parisien est entièrement accessible aux personnes à mobilité réduite. Nous proposons également une connexion WiFi gratuite, un espace de travail cosy et la possibilité de privatiser notre salle pour vos événements professionnels ou privés. Commandes à emporter disponibles, parfaites pour savourer nos spécialités bio où que vous soyez dans Paris.</p>
+    </section>
+
+    <section class="content-section">
+      <h2>Parking &amp; Transports</h2>
+      <p>Plusieurs options de stationnement s&#39;offrent à vous : parking public Rivoli-Châtelet à 2 minutes à pied, stations Vélib&#39; devant l&#39;établissement, et nombreuses lignes de bus (21, 67, 69, 76). Le métro reste le moyen le plus pratique avec les lignes 1, 4, 7, 11 et 14 à proximité immédiate de notre café artisanal.</p>
+    </section>
+  </div>
+</BaseLayout>
+
+<style>
+  .content-wrapper {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1rem;
+  }
+
+  .content-section {
+    padding: 4rem 0;
+  }
+
+  .content-section h2 {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+    color: var(--color-primary, #2563eb);
+  }
+
+  .content-section p {
+    font-size: 1.125rem;
+    line-height: 1.75;
+    color: var(--color-text, #1f2937);
+    margin-bottom: 1rem;
+  }
+
+  .content-section:not(:last-child) {
+    border-bottom: 1px solid #e5e7eb;
+  }
+</style>

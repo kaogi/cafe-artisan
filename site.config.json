@@ -1,0 +1,45 @@
+{
+  "site_name": "Café Artisan",
+  "site_tagline": "L'authenticité du café bio parisien",
+  "pages": [
+    {
+      "title": "Accueil",
+      "slug": "accueil",
+      "description": "Découvrez notre café artisanal parisien, spécialisé dans les cafés bio d'exception et les pâtisseries maison. Une expérience gustative unique au cœur de Paris.",
+      "content_type": "home"
+    },
+    {
+      "title": "Notre Café & Pâtisseries",
+      "slug": "nos-specialites",
+      "description": "Explorez notre sélection de cafés bio torréfiés artisanalement et nos pâtisseries maison préparées chaque jour avec des ingrédients naturels et locaux.",
+      "content_type": "services"
+    },
+    {
+      "title": "Contact & Horaires",
+      "slug": "contact",
+      "description": "Retrouvez-nous au cœur de Paris pour déguster nos spécialités. Informations pratiques, horaires d'ouverture et plan d'accès à notre café artisanal.",
+      "content_type": "contact"
+    }
+  ],
+  "color_scheme": {
+    "primary": "#8B4513",
+    "secondary": "#D2B48C",
+    "accent": "#F4E4BC",
+    "background": "#FFFEF7",
+    "text": "#3E2723"
+  },
+  "navigation": [
+    {
+      "label": "Accueil",
+      "slug": "accueil"
+    },
+    {
+      "label": "Nos Spécialités",
+      "slug": "nos-specialites"
+    },
+    {
+      "label": "Contact",
+      "slug": "contact"
+    }
+  ]
+}

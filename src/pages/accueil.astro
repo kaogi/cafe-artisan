@@ -1,0 +1,73 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Hero from '../components/Hero.astro';
+
+const title = "Accueil";
+const description = "Café Artisan Paris : découvrez nos cafés bio artisanaux et pâtisseries maison. Torréfaction traditionnelle, expérience gustative unique au cœur de Paris.";
+const keywords = ["caf\u00e9 artisanal paris", "caf\u00e9 bio", "torr\u00e9faction artisanale", "p\u00e2tisserie maison", "caf\u00e9 parisien", "exp\u00e9rience gustative", "caf\u00e9 d'exception", "boutique caf\u00e9 paris"];
+---
+
+<BaseLayout {title} {description} {keywords}>
+  <Hero
+    title="L\'Art du Café Bio au Cœur de Paris"
+    subtitle="Découvrez une expérience gustative unique avec nos cafés artisanaux d\'exception et nos pâtisseries maison, dans l\'authenticité parisienne."
+  />
+
+  <!-- Content sections -->
+  <div class="content-wrapper">
+    <section class="content-section">
+      <h2>Notre Passion du Café Artisanal</h2>
+      <p>Chez Café Artisan, nous célébrons l&#39;art traditionnel du café depuis le cœur de Paris. Notre torréfaction artisanale révèle les arômes authentiques de grains bio soigneusement sélectionnés. Chaque tasse raconte l&#39;histoire d&#39;un terroir respecté et d&#39;un savoir-faire transmis avec passion.</p>
+    </section>
+
+    <section class="content-section">
+      <h2>Des Cafés Bio d&#39;Exception</h2>
+      <p>Nos cafés biologiques proviennent directement de plantations éthiques et durables. Torréfiés quotidiennement dans notre atelier parisien, ils offrent une palette aromatique riche et complexe. Du petit-déjeuner à la pause gourmande, nos mélanges signature accompagnent vos moments précieux avec intensité et délicatesse.</p>
+    </section>
+
+    <section class="content-section">
+      <h2>Pâtisseries Maison &amp; Gourmandises</h2>
+      <p>Nos pâtissiers créent chaque matin des douceurs artisanales qui s&#39;accordent parfaitement avec nos cafés d&#39;exception. Croissants dorés, viennoiseries croustillantes et desserts raffinés : tout est préparé sur place avec des ingrédients de première qualité pour sublimer votre expérience gustative.</p>
+    </section>
+
+    <section class="content-section">
+      <h2>L&#39;Expérience Café Artisan</h2>
+      <p>Plus qu&#39;un simple café parisien, Café Artisan est un lieu de rencontre authentique où se mêlent tradition et modernité. Notre équipe passionnée vous accueille dans une atmosphère chaleureuse, partageant avec vous les secrets de la dégustation et l&#39;histoire de nos origines d&#39;exception.</p>
+    </section>
+
+    <section class="content-section">
+      <h2>Venez Nous Découvrir</h2>
+      <p>Située au cœur de Paris, notre boutique vous invite à vivre un moment d&#39;exception. Que ce soit pour un café matinal, un déjeuner gourmand ou une pause sucrée, nous vous promettons une expérience sensorielle mémorable dans l&#39;authentique tradition du café artisanal français.</p>
+    </section>
+  </div>
+</BaseLayout>
+
+<style>
+  .content-wrapper {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1rem;
+  }
+
+  .content-section {
+    padding: 4rem 0;
+  }
+
+  .content-section h2 {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+    color: var(--color-primary, #2563eb);
+  }
+
+  .content-section p {
+    font-size: 1.125rem;
+    line-height: 1.75;
+    color: var(--color-text, #1f2937);
+    margin-bottom: 1rem;
+  }
+
+  .content-section:not(:last-child) {
+    border-bottom: 1px solid #e5e7eb;
+  }
+</style>

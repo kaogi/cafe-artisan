@@ -1,0 +1,73 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Hero from '../components/Hero.astro';
+
+const title = "Notre Café & Pâtisseries";
+const description = "Découvrez nos cafés bio torréfiés artisanalement et pâtisseries maison chez Café Artisan Paris. Ingrédients naturels, savoir-faire traditionnel et qualité.";
+const keywords = ["caf\u00e9 bio Paris", "p\u00e2tisseries artisanales", "torr\u00e9faction artisanale", "caf\u00e9 parisien", "ingr\u00e9dients naturels", "commerce \u00e9quitable", "barista", "viennoiseries maison"];
+---
+
+<BaseLayout {title} {description} {keywords}>
+  <Hero
+    title="Savourez l\'Excellence du Café Bio et des Pâtisseries Artisanales"
+    subtitle="Découvrez nos cafés torréfiés avec passion et nos pâtisseries maison, préparées quotidiennement avec des ingrédients naturels et locaux dans le respect des traditions parisiennes."
+  />
+
+  <!-- Content sections -->
+  <div class="content-wrapper">
+    <section class="content-section">
+      <h2>Nos Cafés Bio Torréfiés Artisanalement</h2>
+      <p>Chez Café Artisan, chaque grain de café bio est sélectionné avec soin auprès de producteurs engagés dans une agriculture durable. Notre maître torréfacteur révèle les arômes uniques de chaque origine grâce à une torréfaction artisanale maîtrisée. De l&#39;expresso corsé aux cafés de terroir aux notes florales, découvrez une palette gustative exceptionnelle qui célèbre l&#39;authenticité du café parisien.</p>
+    </section>
+
+    <section class="content-section">
+      <h2>Pâtisseries Maison aux Ingrédients Naturels</h2>
+      <p>Nos pâtissiers créent quotidiennement une sélection de viennoiseries et gâteaux en utilisant exclusivement des ingrédients naturels et locaux. Croissants dorés au beurre fermier, éclairs à la vanille bourbon, tartes aux fruits de saison... Chaque création respecte les recettes traditionnelles françaises tout en privilégiant la qualité et la fraîcheur.</p>
+    </section>
+
+    <section class="content-section">
+      <h2>L&#39;Art du Café à la Française</h2>
+      <p>Notre expertise se transmet dans chaque tasse servie. Nos baristas maîtrisent parfaitement l&#39;art de l&#39;extraction pour sublimer les saveurs de nos cafés bio. Que vous préfériez un café filtre délicat, un cappuccino velouté ou un espresso intense, nous adaptons notre savoir-faire à vos préférences pour vous offrir une expérience gustative authentique.</p>
+    </section>
+
+    <section class="content-section">
+      <h2>Engagement Local et Développement Durable</h2>
+      <p>Notre démarche s&#39;inscrit dans une philosophie respectueuse de l&#39;environnement et du terroir parisien. Nous privilégions les circuits courts, travaillons avec des producteurs locaux pour nos pâtisseries et proposons exclusivement des cafés issus du commerce équitable. Cette approche durable garantit la qualité de nos produits tout en soutenant une économie responsable.</p>
+    </section>
+
+    <section class="content-section">
+      <h2>Une Expérience Gustative Unique</h2>
+      <p>Venez découvrir l&#39;harmonie parfaite entre nos cafés d&#39;exception et nos pâtisseries artisanales. Notre équipe passionnée vous conseille pour créer des accords parfaits et vous faire vivre des moments de dégustation inoubliables. Café Artisan, c&#39;est l&#39;assurance de produits authentiques dans une atmosphère chaleureuse typiquement parisienne.</p>
+    </section>
+  </div>
+</BaseLayout>
+
+<style>
+  .content-wrapper {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1rem;
+  }
+
+  .content-section {
+    padding: 4rem 0;
+  }
+
+  .content-section h2 {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+    color: var(--color-primary, #2563eb);
+  }
+
+  .content-section p {
+    font-size: 1.125rem;
+    line-height: 1.75;
+    color: var(--color-text, #1f2937);
+    margin-bottom: 1rem;
+  }
+
+  .content-section:not(:last-child) {
+    border-bottom: 1px solid #e5e7eb;
+  }
+</style>
